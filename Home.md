@@ -5,6 +5,7 @@ Content here.
 
 ## API Test Coverage
 Content here.
+### Thoughts on just API testing.
 
 ## API Documentation
 Content here.
