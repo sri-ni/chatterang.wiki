@@ -1,14 +1,6 @@
 # chatterang wiki!
 
-
-
-
 ## Design decisions
-Content here.
-
-
-
-## API Documentation
 Content here.
 
 ## Library usage
