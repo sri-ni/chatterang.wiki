@@ -1,4 +1,4 @@
-# Welcome to the chatterang wiki!
+# chatterang wiki!
 
 ## Install
 `git clone https://github.com/sri-ni/chatterang.git`
