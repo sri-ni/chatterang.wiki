@@ -37,9 +37,9 @@ To download **postman** go [here](https://www.getpostman.com/).
 Content here.
 
 ## API Test Coverage
-**mochaJS** was used to run the test.
-**chaiJS** expect assertion style was used.
-**supertest** was used to run API requests.
+- **mochaJS** was used to run the test.
+- **chaiJS** expect assertion style was used.
+- **supertest** was used to run API requests.
 
 ## API Documentation
 Content here.
