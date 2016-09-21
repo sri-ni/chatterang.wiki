@@ -1,7 +1,9 @@
 # chatterang wiki!
 
-## Design decisions
+## API Design
 Content here.
+
+## Route Design
 
 ## Library usage
 ### lodash
