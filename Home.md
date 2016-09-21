@@ -22,17 +22,6 @@ To download **postman** go [here](https://www.getpostman.com/).
 `npm run test`
 
 
-## Tech Stack
-- nodeJS
-- mocha, chai and supertest
-- babel
-- es6/es7
-- apidocJS
-- ssl cert & https
-- mysql
-- sequelize
-
-
 ## Design decisions
 Content here.
 
