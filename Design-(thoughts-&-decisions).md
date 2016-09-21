@@ -12,7 +12,8 @@ There were couple of design choices in handling the request, parsing and serving
 I picked a middleware based option 1 as described below.
 
 ### Option 2
-A simple controller function that 
+A simple controller function that goes through the following linear steps.
+
 1. Tokenizes the content
 2. Parses each token 
 3. Pushes token into respective arrays of mentions, emotions or links
