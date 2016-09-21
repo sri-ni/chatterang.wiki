@@ -31,8 +31,10 @@ A simple controller function that goes through the following linear steps.
 
 ## Library usage
 
-### lodash
-It is a library that is powerfully optimized to be in situations better than native code.
+### [lodash](https://lodash.com/docs)
+This one is a no-brainer.
+It is a powerful utility library that is optimized to be sometimes multifold better than native implementations.
+**DRY** principle.
 
 ### [node-metainspector](https://github.com/gabceb/node-metainspector)
 I used this library instead of rolling my own since it already had [cheerio](https://github.com/cheeriojs/cheerio) and [request](https://github.com/request/request) under the hood. They are the prime libraries to use for rolling my own anyway. It also has scraped data in convenience object properties. **DRY**!
