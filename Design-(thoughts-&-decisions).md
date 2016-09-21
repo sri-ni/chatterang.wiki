@@ -8,8 +8,15 @@ The POST body takes an object with a **message** property that takes a string va
 * Otherwise, based on presence of _mentions, emoticons_ and _links_, the relevant blobs are returned.
 
 ## Route Design
-There were couple of design choices in handling the request, parsing and serving the response.
-I picked a middleware based option 1 as described below.
+There were couple of design choices in handling the request, parsing content and serving the response.
+I picked a middleware based **Option 1** as described below.
+
+### Option 1
+The POST request will be sent through a series of middlewares. Each middleware will parse specific content that it is responsible for and augment the `req` object with the data. 
+
+1. checkSplit middleware - checks for presence of message content. Sends `400` on no content. Else, splits message into token array and calls `next`.
+2. parseMentions middleware - parses out the _mentions_, augments `req` object and calls `next`.
+3. parseEmoticons middleware - parses out the _emoticons_, augments `req` object and calls `next`.
 
 ### Option 2
 A simple controller function that goes through the following linear steps.
