@@ -17,6 +17,8 @@ The POST request will be sent through a series of middlewares. Each middleware w
 1. checkSplit middleware - checks for presence of message content. Sends `400` on no content. Else, splits message into token array and calls `next`.
 2. parseMentions middleware - parses out the _mentions_, augments `req` object and calls `next`.
 3. parseEmoticons middleware - parses out the _emoticons_, augments `req` object and calls `next`.
+4. parseLinks middleware - parses out the _links_, augments `req` object and calls `next`.
+5. final handler - builds `resultObj` object by putting all the parsed objects together from middleware steps 2-4. If empty object, returns `204` denoting no parseable content. Else, returns the parsed JSON response.
 
 ### Option 2
 A simple controller function that goes through the following linear steps.
@@ -32,6 +34,5 @@ A simple controller function that goes through the following linear steps.
 ### lodash
 It is a library that is powerfully optimized to be in situations better than native code.
 
-### node-metainspector
-cheerio
-request
+### [node-metainspector](https://github.com/gabceb/node-metainspector)
+I used this library instead of rolling my own since it already had [cheerio](https://github.com/cheeriojs/cheerio) and [request](https://github.com/request/request) under the hood. They are the prime libraries to use for rolling my own anyway. It also has scraped data in convenience object properties. **DRY**!
