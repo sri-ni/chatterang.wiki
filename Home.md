@@ -4,4 +4,4 @@
 
 1. [Design (thoughts & decisions)](https://github.com/sri-ni/chatterang/wiki/1.-Design-(thoughts-&-decisions))
 2. [Install & Usage](https://github.com/sri-ni/chatterang/wiki/2.-Install-&-Usage)
-
+3. [Documentation] (https://github.com/sri-ni/chatterang/wiki/3.-Documentation)
