@@ -1,1 +1,6 @@
-Welcome to the chatterang wiki!
+## Welcome to the chatterang wiki!
+
+### Table of Contents
+
+1. [Design (thoughts & decisions)](https://github.com/sri-ni/chatterang/wiki/1.-Design-(thoughts-&-decisions))
+
